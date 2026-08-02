@@ -1,0 +1,89 @@
+.faq-section {
+
+    padding: 120px 0;
+
+    background: var(--surface);
+
+}
+
+
+
+.accordion {
+
+    max-width: 900px;
+
+    margin: auto;
+
+}
+
+
+
+.accordion-item {
+
+    background:
+
+        rgba(255, 255, 255, .04);
+
+    border:
+
+        1px solid var(--border);
+
+    margin-bottom: 15px;
+
+    border-radius: 18px !important;
+
+    overflow: hidden;
+
+}
+
+
+
+.accordion-button {
+
+    background:
+
+        transparent;
+
+    color: white;
+
+    font-weight: 600;
+
+    padding: 25px;
+
+}
+
+
+
+.accordion-button:not(.collapsed) {
+
+    background:
+
+        rgba(0, 212, 255, .08);
+
+    color: var(--primary);
+
+}
+
+
+
+.accordion-button:focus {
+
+    box-shadow: none;
+
+}
+
+
+
+.accordion-body {
+
+    background:
+
+        rgba(0, 0, 0, .15);
+
+    color: var(--text-secondary);
+
+    padding: 25px;
+
+    line-height: 1.7;
+
+}

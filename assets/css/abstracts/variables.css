@@ -1,0 +1,29 @@
+:root {
+
+    /* Cores */
+    --primary: #00d4ff;
+    --primary-dark: #009ec3;
+
+    --background: #05070d;
+    --surface: #10141d;
+    --surface-light: #1b2230;
+
+    --text: #ffffff;
+    --text-secondary: #c2c7d0;
+
+    --border: rgba(255,255,255,.08);
+
+    /* Sombras */
+    --shadow: 0 15px 40px rgba(0,0,0,.35);
+    --glow: 0 0 25px rgba(0,212,255,.35);
+
+    /* Bordas */
+    --radius: 16px;
+
+    /* Transições */
+    --transition: .3s ease;
+
+    /* Largura padrão */
+    --container: 1200px;
+
+}

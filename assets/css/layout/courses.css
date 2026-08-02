@@ -1,0 +1,63 @@
+.courses-section {
+
+    padding: 120px 0;
+
+    background: var(--background);
+
+}
+
+
+
+.course-tags {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin: 25px 0;
+
+}
+
+
+
+.course-level {
+
+    color: var(--text-secondary);
+
+    margin-bottom: 30px;
+
+    font-size: .95rem;
+
+}
+
+
+
+.course-level i {
+
+    color: var(--primary);
+
+    margin-right: 8px;
+
+}
+
+
+
+.card-premium h3 {
+
+    font-size: 1.6rem;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+.card-premium p {
+
+    color: var(--text-secondary);
+
+    line-height: 1.7;
+
+}

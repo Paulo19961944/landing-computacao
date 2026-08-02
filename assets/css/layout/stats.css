@@ -1,0 +1,103 @@
+.stats-section {
+
+    padding: 100px 0;
+
+    background:
+
+        linear-gradient(180deg,
+
+            var(--surface),
+
+            var(--background));
+
+}
+
+
+
+.stat-card {
+
+    height: 100%;
+
+    text-align: center;
+
+    padding: 40px 25px;
+
+    background:
+
+        rgba(255, 255, 255, .04);
+
+    border:
+
+        1px solid var(--border);
+
+    border-radius: 24px;
+
+    transition: .35s;
+
+}
+
+
+
+.stat-card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow: var(--shadow);
+
+    border-color:
+
+        rgba(0, 212, 255, .4);
+
+}
+
+
+
+.stat-icon {
+
+    width: 70px;
+
+    height: 70px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 20px;
+
+    background:
+
+        rgba(0, 212, 255, .1);
+
+    color: var(--primary);
+
+    font-size: 30px;
+
+    margin-bottom: 25px;
+
+}
+
+
+
+.stat-number {
+
+    font-size: 3rem;
+
+    font-weight: 800;
+
+    color: white;
+
+}
+
+
+
+.stat-label {
+
+    margin-top: 10px;
+
+    color: var(--text-secondary);
+
+}

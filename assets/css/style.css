@@ -1,0 +1,50 @@
+/*======================================
+            ABSTRACTS
+======================================*/
+
+@import url("./abstracts/variables.css");
+@import url("./abstracts/animations.css");
+
+/*======================================
+                BASE
+======================================*/
+
+@import url("./base/reset.css");
+@import url("./base/typography.css");
+
+/*======================================
+              LAYOUT
+======================================*/
+
+@import url("./layout/navbar.css");
+@import url("./layout/sections.css");
+@import url("./layout/footer.css");
+@import url("./layout/companies.css");
+@import url("./layout/courses.css");
+@import url("./layout/stats.css");
+@import url("./layout/benefits.css");
+@import url("./layout/journey.css");
+@import url("./layout/testimonials.css");
+@import url("./layout/faq.css");
+@import url("./layout/hero.css");
+@import url("./layout/cta.css");
+
+/*======================================
+          DESIGN SYSTEM
+======================================*/
+
+@import url("./components/buttons.css");
+@import url("./components/cards.css");
+@import url("./components/forms.css");
+@import url("./design-system/badges.css");
+@import url("./design-system/chips.css");
+@import url("./design-system/effects.css");
+@import url("./design-system/utilities.css");
+@import url("./design-system/cards-effects.css");
+@import url("./design-system/stats.css");
+
+/*======================================
+              PAGES
+======================================*/
+
+@import url("./pages/home.css");

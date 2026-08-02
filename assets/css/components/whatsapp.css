@@ -1,0 +1,58 @@
+/*==============================
+          WHATSAPP
+===============================*/
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #25d366;
+    color: white;
+    font-size: 1.8rem;
+    box-shadow: 0 8px 25px rgba(37, 211, 102, .4);
+    z-index: 9999;
+    transition: .35s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1) translateY(-4px);
+    color: white;
+    box-shadow: 0 12px 35px rgba(37, 211, 102, .55);
+}
+
+.whatsapp-float::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 2px solid #25d366;
+    animation: whatsapp-pulse 2s infinite;
+}
+
+@keyframes whatsapp-pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1.6);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .whatsapp-float {
+        width: 54px;
+        height: 54px;
+        font-size: 1.5rem;
+        bottom: 18px;
+        right: 18px;
+    }
+}
+

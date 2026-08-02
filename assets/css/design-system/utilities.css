@@ -1,0 +1,41 @@
+.container-custom {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+}
+
+.text-gradient {
+
+    background: linear-gradient(90deg,
+
+            #00d4ff,
+
+            #7df9ff,
+
+            #ffffff);
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+}
+
+.shadow-primary {
+
+    box-shadow: var(--glow);
+
+}
+
+.rounded-xl {
+
+    border-radius: 22px;
+
+}
+
+.rounded-2xl {
+
+    border-radius: 30px;
+
+}

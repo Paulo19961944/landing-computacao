@@ -1,0 +1,45 @@
+.glass {
+
+    background: rgba(255, 255, 255, .05);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+}
+
+/* Canvas de partículas do hero */
+
+.particles-canvas {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    z-index: 1;
+
+    pointer-events: none;
+
+}
+
+.hover-lift {
+
+    transition: .35s;
+
+}
+
+.hover-lift:hover {
+
+    transform: translateY(-8px);
+
+}
+
+.glow {
+
+    box-shadow: 0 0 30px rgba(0, 212, 255, .25);
+
+}
